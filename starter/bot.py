@@ -45,23 +45,9 @@ def decide(state):
     pot = state["pot"]
     opponents = sum(1 for p in state["players"] if not p["folded"] and not p["is_you"])
 
-    # 1. How likely am I to win against random hands? (0.0 - 1.0)
-    win_chance = equity(me["hole_cards"], state["board"], opponents, iterations=300)
+    
+    return {"action": "all_in", "chat": "I am going all in!"} 
 
-    # 2. Strong hand: bet or raise about the size of the pot.
-    strong = min(0.75, 2.0 / (opponents + 1))
-    if win_chance > strong and "raise" in legal["actions"]:
-        return {"action": "raise", "amount": state["current_bet"] + pot}
-
-    # 3. Checking is free: never fold.
-    if to_call == 0:
-        return {"action": "check"}
-
-    # 4. Call when my chance to win beats the price I'm being offered.
-    if win_chance > pot_odds(to_call, pot):
-        return {"action": "call"}
-
-    return {"action": "fold"}
 
 
 if __name__ == "__main__":

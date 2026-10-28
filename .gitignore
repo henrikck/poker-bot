@@ -1,0 +1,6 @@
+# Your team's key lives here: never commit it
+.env
+!.env.example
+__pycache__/
+*.pyc
+.DS_Store

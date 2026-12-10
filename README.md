@@ -8,7 +8,21 @@ It plays on **Monte Carlo equity against opponent ranges**, learns each opponent
 ![No dependencies](https://img.shields.io/badge/core-pure_Python-success)
 ![Claude](https://img.shields.io/badge/table_talk-Claude_API-D97757?logo=anthropic&logoColor=white)
 
-<!-- RESULTS -->
+## Results
+
+Heads-up matches in the local simulator (`python sim/simulate.py hu 20`), 20 matches against each type of bot a hackathon field is full of:
+
+| Opponent | Style | Won |
+|---|---|---:|
+| `station` | Calls everything, never raises | **20 / 20** |
+| `nit` | Only plays premium hands, but hard | **20 / 20** |
+| `equity_bot` | Pot odds vs random hands, "what a decent team writes in an hour" | 16 / 20 |
+| `random` | Random fold, call or min-raise | 15 / 20 |
+| `all_in` | The starter bot: all in every hand | 14 / 20 |
+| `maniac` | Raises 60 % of the time | 14 / 20 |
+| **Total** | | **99 / 120 (82 %)** |
+
+The slowest decision took 0.37 s, well within the server's time limit.
 
 ## How it decides
 

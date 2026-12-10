@@ -22,7 +22,7 @@ Heads-up matches in the local simulator (`python sim/simulate.py hu 20`), 20 mat
 | `maniac` | Raises 60 % of the time | 14 / 20 |
 | **Total** | | **99 / 120 (82 %)** |
 
-The slowest decision took 0.37 s, well within the server's time limit.
+The simulator gives the bot a shorter thinking budget (`BOT_TIME_SCALE=0.08`) so thousands of hands run quickly. In a real game each Monte Carlo estimate gets up to 0.8 s.
 
 ## How it decides
 

@@ -4,3 +4,7 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# Runtime data written by the bot
+bot/opponent_stats.json
+bot/inject_stats.json

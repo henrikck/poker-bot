@@ -1,9 +1,9 @@
-# Poker bot starter (Python)
+# Bot API (from the ReLU hackathon starter kit)
 
 Everything you need to get a bot into the game. **Python 3.8+, no packages to install.** (On macOS, type `python3` instead of `python`.)
 
 ```sh
-cd starter
+cd bot
 python bot.py          # first run: asks for a team name, registers you, starts playing
 python bot.py --test   # check decide() on sample situations without the server
 ```
